@@ -1,0 +1,2 @@
+proyecto[[:space:]]integrador.rar filter=lfs diff=lfs merge=lfs -text
+proyecto[[:space:]]integrador filter=lfs diff=lfs merge=lfs -text

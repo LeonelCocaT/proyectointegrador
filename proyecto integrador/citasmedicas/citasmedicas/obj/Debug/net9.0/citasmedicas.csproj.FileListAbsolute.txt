@@ -1,0 +1,14 @@
+C:\Users\Dell\Desktop\citasmedicas\citasmedicas\bin\Debug\net9.0\citasmedicas.exe
+C:\Users\Dell\Desktop\citasmedicas\citasmedicas\bin\Debug\net9.0\citasmedicas.deps.json
+C:\Users\Dell\Desktop\citasmedicas\citasmedicas\bin\Debug\net9.0\citasmedicas.runtimeconfig.json
+C:\Users\Dell\Desktop\citasmedicas\citasmedicas\bin\Debug\net9.0\citasmedicas.dll
+C:\Users\Dell\Desktop\citasmedicas\citasmedicas\bin\Debug\net9.0\citasmedicas.pdb
+C:\Users\Dell\Desktop\citasmedicas\citasmedicas\obj\Debug\net9.0\citasmedicas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\citasmedicas\citasmedicas\obj\Debug\net9.0\citasmedicas.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\citasmedicas\citasmedicas\obj\Debug\net9.0\citasmedicas.AssemblyInfo.cs
+C:\Users\Dell\Desktop\citasmedicas\citasmedicas\obj\Debug\net9.0\citasmedicas.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\citasmedicas\citasmedicas\obj\Debug\net9.0\citasmedicas.dll
+C:\Users\Dell\Desktop\citasmedicas\citasmedicas\obj\Debug\net9.0\refint\citasmedicas.dll
+C:\Users\Dell\Desktop\citasmedicas\citasmedicas\obj\Debug\net9.0\citasmedicas.pdb
+C:\Users\Dell\Desktop\citasmedicas\citasmedicas\obj\Debug\net9.0\citasmedicas.genruntimeconfig.cache
+C:\Users\Dell\Desktop\citasmedicas\citasmedicas\obj\Debug\net9.0\ref\citasmedicas.dll

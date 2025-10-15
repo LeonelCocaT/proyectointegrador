@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D1E3375-3A39-4558-B9A5-E10F0D1845B1}|citasmedicas\\citasmedicas.csproj|C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\presentacion\\frmpaciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3D1E3375-3A39-4558-B9A5-E10F0D1845B1}|citasmedicas\\citasmedicas.csproj|solutionrelative:citasmedicas\\presentacion\\frmpaciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D1E3375-3A39-4558-B9A5-E10F0D1845B1}|citasmedicas\\citasmedicas.csproj|C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\entidades\\datospaciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D1E3375-3A39-4558-B9A5-E10F0D1845B1}|citasmedicas\\citasmedicas.csproj|solutionrelative:citasmedicas\\entidades\\datospaciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D1E3375-3A39-4558-B9A5-E10F0D1845B1}|citasmedicas\\citasmedicas.csproj|C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\negocios\\npaciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D1E3375-3A39-4558-B9A5-E10F0D1845B1}|citasmedicas\\citasmedicas.csproj|solutionrelative:citasmedicas\\negocios\\npaciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D1E3375-3A39-4558-B9A5-E10F0D1845B1}|citasmedicas\\citasmedicas.csproj|c:\\users\\dell\\downloads\\c#\\citasmedicas\\citasmedicas\\presentacion\\frmpaciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D1E3375-3A39-4558-B9A5-E10F0D1845B1}|citasmedicas\\citasmedicas.csproj|solutionrelative:citasmedicas\\presentacion\\frmpaciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D1E3375-3A39-4558-B9A5-E10F0D1845B1}|citasmedicas\\citasmedicas.csproj|C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\datos\\dpacientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D1E3375-3A39-4558-B9A5-E10F0D1845B1}|citasmedicas\\citasmedicas.csproj|solutionrelative:citasmedicas\\datos\\dpacientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D1E3375-3A39-4558-B9A5-E10F0D1845B1}|citasmedicas\\citasmedicas.csproj|C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\datos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D1E3375-3A39-4558-B9A5-E10F0D1845B1}|citasmedicas\\citasmedicas.csproj|solutionrelative:citasmedicas\\datos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D1E3375-3A39-4558-B9A5-E10F0D1845B1}|citasmedicas\\citasmedicas.csproj|C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\presentacion\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3D1E3375-3A39-4558-B9A5-E10F0D1845B1}|citasmedicas\\citasmedicas.csproj|solutionrelative:citasmedicas\\presentacion\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D1E3375-3A39-4558-B9A5-E10F0D1845B1}|citasmedicas\\citasmedicas.csproj|C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\presentacion\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D1E3375-3A39-4558-B9A5-E10F0D1845B1}|citasmedicas\\citasmedicas.csproj|solutionrelative:citasmedicas\\presentacion\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmPaciente.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\PRESENTACION\\frmPaciente.cs",
+              "RelativeDocumentMoniker": "citasmedicas\\PRESENTACION\\frmPaciente.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\PRESENTACION\\frmPaciente.cs",
+              "RelativeToolTip": "citasmedicas\\PRESENTACION\\frmPaciente.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAmwNQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T21:39:45.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Npaciente.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\NEGOCIOS\\Npaciente.cs",
+              "RelativeDocumentMoniker": "citasmedicas\\NEGOCIOS\\Npaciente.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\NEGOCIOS\\Npaciente.cs",
+              "RelativeToolTip": "citasmedicas\\NEGOCIOS\\Npaciente.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwE4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T20:53:14.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "datosPaciente.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\ENTIDADES\\datosPaciente.cs",
+              "RelativeDocumentMoniker": "citasmedicas\\ENTIDADES\\datosPaciente.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\ENTIDADES\\datosPaciente.cs",
+              "RelativeToolTip": "citasmedicas\\ENTIDADES\\datosPaciente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:56:22.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dpacientes.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\DATOS\\Dpacientes.cs",
+              "RelativeDocumentMoniker": "citasmedicas\\DATOS\\Dpacientes.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\DATOS\\Dpacientes.cs",
+              "RelativeToolTip": "citasmedicas\\DATOS\\Dpacientes.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAowDoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:40:07.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\PRESENTACION\\Form1.cs",
+              "RelativeDocumentMoniker": "citasmedicas\\PRESENTACION\\Form1.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\PRESENTACION\\Form1.cs",
+              "RelativeToolTip": "citasmedicas\\PRESENTACION\\Form1.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:23:24.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\DATOS\\Conexion.cs",
+              "RelativeDocumentMoniker": "citasmedicas\\DATOS\\Conexion.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\DATOS\\Conexion.cs",
+              "RelativeToolTip": "citasmedicas\\DATOS\\Conexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T16:52:59.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\PRESENTACION\\Form1.cs",
+              "RelativeDocumentMoniker": "citasmedicas\\PRESENTACION\\Form1.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\PRESENTACION\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "citasmedicas\\PRESENTACION\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T16:38:35.374Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmPaciente.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\PRESENTACION\\frmPaciente.cs",
+              "RelativeDocumentMoniker": "citasmedicas\\PRESENTACION\\frmPaciente.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\c#\\citasmedicas\\citasmedicas\\PRESENTACION\\frmPaciente.cs [Dise\u00F1o]",
+              "RelativeToolTip": "citasmedicas\\PRESENTACION\\frmPaciente.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T17:45:16.341Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
